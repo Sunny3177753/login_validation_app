@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "448115945187",
+    "project_id": "loginvalidationapp",
+    "storage_bucket": "loginvalidationapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:448115945187:android:6b204f82cbff9dd22ddfd6",
+        "android_client_info": {
+          "package_name": "com.example.login_field_form"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDs7qyc0wyT8bFNughEb7mgKiOk0wdU1AI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
